@@ -10,7 +10,7 @@ The grammar of Tigress is similar to Tiger, but there are some modifications. Th
 |---|---|
 | 1 Lexical Aspects | Strings are not supported |
 | 2.1 Lvalues | ok |
-| 2.2 Return values | ok|
+| 2.2 Return values | ok |
 | 2.3 Record and Array Literals | not supported |
 | 2.4 Function Calls | ok |
 | 2.5 Operators | ok |
@@ -19,4 +19,4 @@ The grammar of Tigress is similar to Tiger, but there are some modifications. Th
 | 2.8 Flow control | ok? |
 | 2.9 Let | partially supported |
 | 3 Declarations| ok |
-| 4 Standard Library | NO |
+| 4 Standard Library | not complete |
